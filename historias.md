@@ -2,9 +2,9 @@
 
 | Identificador | Nombre | Descripción |
 |--------------|--------|-------------|
-| [HU001](HU001) | Registro de usuario| Como cliente Cuando accedo a la plataforma por primera vez  Dado que necesito crear una cuenta personal  
-Yo quiero registrar mis datos básicos como nombre, correo, teléfono y contraseña  
-Para poder ingresar al sistema y realizar compras  
+| [HU001](HU001) | Registro de usuario| Como cliente |Cuando accedo a la plataforma por primera vez|  |Dado que necesito crear una cuenta personal  |
+|Yo quiero registrar mis datos básicos como nombre, correo, teléfono y contraseña | 
+|Para poder ingresar al sistema y realizar compras  |
 Esto permitirá que mis datos queden almacenados de forma segura y única dentro del sistema.| 
 |[HU002](HU002)  | Registrar dirección de envío | Como cliente  
 Cuando deseo recibir un pedido en mi domicilio  
