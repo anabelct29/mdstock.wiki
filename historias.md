@@ -34,13 +34,13 @@ Para poder continuar con la compra más adelante  Esto permitirá almacenar mis 
 Dado que algunos pueden estar cerca de agotarse  
 Yo quiero visualizar los productos con inventario por debajo del stock mínimo  
 Para tomar decisiones sobre reabastecimiento  
-| HU009 | Alertas de inventario | **Como** administrador  
+|  [HU007](HU007) | Alertas de inventario | **Como** administrador  
 Cuando reviso los productos del sistema  
 Dado que algunos pueden estar cerca de agotarse  
 Yo quiero visualizar los productos con inventario por debajo del stock mínimo  
 Para tomar decisiones sobre reabastecimiento  
 Esto permitirá evitar quiebres de inventario y mejorar la disponibilidad. |
-|[HU007](HU007)| Asignación de roles | Como administrador  
+|[HU008](HU008)| Asignación de roles | Como administrador  
 Cuando gestiono los usuarios del sistema  
 Dado que no todos tienen los mismos permisos  
 Yo quiero asignar roles como cliente, empleado o administrador  
