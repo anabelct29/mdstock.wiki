@@ -2,7 +2,7 @@
 
 | Identificador | Nombre | Descripción |
 |--------------|--------|-------------|
-| HU001 | Registro de usuario | |**Como** cliente | 
+| HU001 | Registro de usuario | **Como** cliente  
 **Cuando** accedo a la plataforma por primera vez  
 **Dado que** necesito crear una cuenta personal  
 **Yo quiero** registrar mis datos básicos como nombre, correo, teléfono y contraseña  
