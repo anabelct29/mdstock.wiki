@@ -2,15 +2,13 @@
 
 | Identificador | Nombre | Descripción |
 |--------------|--------|-------------|
-| [HU001](HU001) | Registro de usuario| Como cliente<br> Cuando accedo a la plataforma por primera vez<br>Dado que necesito crear una cuenta persona<br> Yo quiero registrar mis datos básicos como nombre, correo, teléfono y contraseña | 
-|Para poder ingresar al sistema y realizar compras  |
-Esto permitirá que mis datos queden almacenados de forma segura y única dentro del sistema.| 
-|[HU002](HU002)  | Registrar dirección de envío | Como cliente  
+| [HU001](HU001) | Registro de usuario| Como cliente<br> Cuando accedo a la plataforma por primera vez<br>Dado que necesito crear una cuenta persona<br> Yo quiero registrar mis datos básicos como nombre, correo, teléfono y contraseña<br> Para poder ingresar al sistema y realizar compras <br>Esto permitirá que mis datos queden almacenados de forma segura y única dentro del sistema.
+|[HU002](HU002)  | Registrar dirección de envío | Como cliente  <br>
 Cuando deseo recibir un pedido en mi domicilio  
-Dado que necesito especificar dónde quiero que llegue  
-Yo quiero registrar una o varias direcciones de envío  
-Para seleccionarlas al momento de realizar un pedido  
-Esto permitirá que mis envíos sean procesados correctamente según la dirección registrada. |
+<br>Dado que necesito especificar dónde quiero que llegue  
+<br>Yo quiero registrar una o varias direcciones de envío  
+<br>Para seleccionarlas al momento de realizar un pedido  
+<br>Esto permitirá que mis envíos sean procesados correctamente según la dirección registrada. |
 | [HU003](HU003)  | Visualizar listado de productos | Como cliente  
 Cuando entro a la sección de productos  
 Dado que necesito ver qué opciones están disponibles  
@@ -45,6 +43,3 @@ Yo quiero asignar roles como cliente, empleado o administrador
 Para definir los accesos y funcionalidades permitidas para cada usuario  
 Esto permitirá mantener controladas las acciones del sistema según el rol otorgado. |
 
-| Identificador | Nombre                           | Descripción                                                                                                                                                                                                                                         |
-|---------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ASR001        | Consultar Inventario en Tiempo Real | Como gerente de cuenta, cuando realizo una consulta de inventario durante una visita al cliente, dado que la plataforma opera normalmente, yo quiero obtener información actualizada sobre la disponibilidad de productos para poder confirmar la entrega de pedidos con precisión y evitar promesas incumplidas. Esto debe suceder en máximo 2 segundos. |
