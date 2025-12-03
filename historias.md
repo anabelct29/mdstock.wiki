@@ -44,3 +44,7 @@ Dado que no todos tienen los mismos permisos
 Yo quiero asignar roles como cliente, empleado o administrador  
 Para definir los accesos y funcionalidades permitidas para cada usuario  
 Esto permitirá mantener controladas las acciones del sistema según el rol otorgado. |
+
+| Identificador | Nombre                           | Descripción                                                                                                                                                                                                                                         |
+|---------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ASR001        | Consultar Inventario en Tiempo Real | Como gerente de cuenta, cuando realizo una consulta de inventario durante una visita al cliente, dado que la plataforma opera normalmente, yo quiero obtener información actualizada sobre la disponibilidad de productos para poder confirmar la entrega de pedidos con precisión y evitar promesas incumplidas. Esto debe suceder en máximo 2 segundos. |
