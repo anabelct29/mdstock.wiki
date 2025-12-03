@@ -1,4 +1,4 @@
-# Historias de Usuario – MDSTOCK
+#Listado de historias de usuario
 
 | Identificador | Nombre | Descripción |
 |--------------|--------|-------------|
