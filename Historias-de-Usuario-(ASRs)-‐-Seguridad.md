@@ -6,3 +6,10 @@
 | ASR-S003 | Protección de inventario | **Como** administrador<br>**Cuando** consulto o actualizo el inventario<br>**Dado que** cualquier alteración no autorizada puede afectar la operación<br>**Yo quiero** que solo usuarios con rol autorizado puedan modificar cantidades<br>**Para** mantener la integridad del inventario<br>**Esto debe** impedir la edición sin credenciales válidas. |
 | ASR-S004 | Seguridad en compras | **Como** cliente<br>**Cuando** realizo un pedido<br>**Dado que** estoy enviando información personal<br>**Yo quiero** que el proceso sea seguro<br>**Para** proteger mis datos y mi compra<br>**Esto debe** evitar que se envíe información incompleta o incorrecta. |
 | ASR-S005 | Validación de formularios | **Como** cliente<br>**Cuando** lleno formularios de registro, direcciones o pedidos<br>**Dado que** puedo cometer errores al escribir<br>**Yo quiero** que el sistema valide los datos ingresados<br>**Para** asegurar que la información sea correcta<br>**Esto debe** impedir guardar campos vacíos o con formato inválido. |
+
+# Historias de Usuario (ASRs) - Priorizados
+
+| Identificador | Nombre |
+|--------------|--------|
+| ASR-S001 | Protección de credenciales |
+| ASR-S002 | Control de acceso por roles |
