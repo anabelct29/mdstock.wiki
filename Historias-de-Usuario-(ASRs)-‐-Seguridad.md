@@ -1,4 +1,4 @@
-#Listado de historias de usuario
+# Listado de historias de usuario
 | Identificador | Nombre | Descripción |
 |--------------|--------|-------------|
 | ASR-S001 | Protección de credenciales | **Como** usuario registrado<br>**Cuando** inicio sesión en la plataforma<br>**Dado que** manejo información personal y credencial sensible<br>**Yo quiero** que mi contraseña esté almacenada de forma encriptada<br>**Para** evitar accesos no autorizados incluso si la base de datos es comprometida<br>**Esto debe** garantizar que ninguna contraseña se almacene en texto plano. |
